@@ -1,3 +1,4 @@
+test
 # Egg.js 深入浅出学习笔记 (重新构思，停更中...) 
 
 <img src="https://user-images.githubusercontent.com/8216630/36643554-09c850b0-1a88-11e8-9c75-495886f9bfcd.png" width="320" />
